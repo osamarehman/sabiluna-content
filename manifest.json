@@ -1,0 +1,80 @@
+{
+  "note": "Index of the downloadable page-image Quran editions. The page packs are not bundled: the app downloads <base_url>/<file> and checks each file's size and sha256 before using it. Built by tool/mushaf/build_payload.py (see its build.json); the page maps are the <id>.json files next to this one. To add an edition, add an entry here, its page map and its packs at base_url.",
+  "version": 1,
+  "base_url": "https://github.com/osamarehman/sabiluna-content/releases/download/mushaf-v1",
+  "editions": [
+    {
+      "id": "16_line",
+      "name": "16 line",
+      "name_ur": "16 سطری",
+      "publisher": "Taj Company Limited, Lahore, Karachi, Rawalpindi, Peshawar",
+      "publisher_ur": "تاج کمپنی لمیٹڈ، لاہور، کراچی، راولپنڈی، پشاور",
+      "page_map": "assets/mushaf/16_line.json",
+      "width": 1244,
+      "height": 1848,
+      "parts": [
+        {
+          "file": "16_line-01.sbpk",
+          "first_page": 1,
+          "last_page": 350,
+          "size_bytes": 19998740,
+          "sha256": "dba51118c0d5121f6bb718362e6a0b885e95e6c205594b8528ede34491855ed9"
+        },
+        {
+          "file": "16_line-02.sbpk",
+          "first_page": 351,
+          "last_page": 558,
+          "size_bytes": 11726136,
+          "sha256": "d84f64e6b3ce0620f595cc04afa895bc269bb17ff67123a68078c7bd753a1639"
+        }
+      ]
+    },
+    {
+      "id": "9_line",
+      "name": "9 line",
+      "name_ur": "9 سطری",
+      "publisher": "Gaba Sons, Urdu Manzil, Urdu Bazar, Karachi",
+      "publisher_ur": "گابا سنز، اردو منزل، اردو بازار، کراچی",
+      "page_map": "assets/mushaf/9_line.json",
+      "width": 1679,
+      "height": 2224,
+      "parts": [
+        {
+          "file": "9_line-01.sbpk",
+          "first_page": 1,
+          "last_page": 390,
+          "size_bytes": 19981200,
+          "sha256": "a07b380647452d3189852cfe12a368d89d938ab6f5163fcb16c409c0c18aaed0"
+        },
+        {
+          "file": "9_line-02.sbpk",
+          "first_page": 391,
+          "last_page": 777,
+          "size_bytes": 19989572,
+          "sha256": "0e0853ee0696a4eaf166f6410d8b47577ab43a8173130bb61b81a4068048ae48"
+        },
+        {
+          "file": "9_line-03.sbpk",
+          "first_page": 778,
+          "last_page": 1160,
+          "size_bytes": 19989098,
+          "sha256": "bd3d8afaf8b01554510470159fbf820965f73df883bea0bac90765f719d7628b"
+        },
+        {
+          "file": "9_line-04.sbpk",
+          "first_page": 1161,
+          "last_page": 1541,
+          "size_bytes": 19960092,
+          "sha256": "d4401e41f57381811e1e946d844761b423f54c9b3e455e3bff8771792cf85826"
+        },
+        {
+          "file": "9_line-05.sbpk",
+          "first_page": 1542,
+          "last_page": 1891,
+          "size_bytes": 19182986,
+          "sha256": "90c3eacc34cca9c42a452fb844ba87eb45a11c97de01630d86d25050eedfb3e7"
+        }
+      ]
+    }
+  ]
+}
